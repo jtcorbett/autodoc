@@ -1,0 +1,4 @@
+- This project should be written in python
+- This project uses uv to manage dependencies
+- OpenAI key is stored in the `OPENAI_API_KEY` env var
+- Anthropic key is stored in the `ANTHROPIC_API_KEY` env var
